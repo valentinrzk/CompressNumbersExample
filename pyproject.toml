@@ -1,0 +1,18 @@
+[project]
+name = "compress-numbers-example"
+version = "0.1.0"
+description = "Example project with tests"
+requires-python = ">=3.10"
+
+# Основные зависимости
+dependencies = []
+
+# Тестовые зависимости
+[project.optional-dependencies]
+test = [
+    "pytest>=7.0",
+    "hypothesis>=6.0"
+]
+
+[tool.pytest.ini_options]
+testpaths = ["tests"]

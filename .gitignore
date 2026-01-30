@@ -1,0 +1,73 @@
+# ===============================
+# Python
+# ===============================
+__pycache__/
+*.py[cod]
+*.pyo
+*.pyd
+*.pyc
+*.so
+*.egg-info/
+*.egg
+build/
+dist/
+
+# Virtual environments
+venv/
+.env/
+.venv/
+ENV/
+env/
+pip-wheel-metadata/
+
+# Pytest
+.pytest_cache/
+.coverage
+htmlcov/
+.coverage.*
+.pytest_cache/
+.mypy_cache/
+.cache/
+
+# Hypothesis
+.hypothesis/
+
+# ===============================
+# IDEs
+# ===============================
+# PyCharm / IntelliJ
+.idea/
+*.iml
+
+# VS Code
+.vscode/
+
+# ===============================
+# OS
+# ===============================
+# Windows
+Thumbs.db
+desktop.ini
+
+# macOS
+.DS_Store
+
+# Linux
+*~
+
+# ===============================
+# Logs & temp files
+# ===============================
+*.log
+*.tmp
+*.bak
+
+# ===============================
+# Jupyter
+# ===============================
+.ipynb_checkpoints/
+
+# ===============================
+# Packaging / Poetry
+# ===============================
+poetry.lock
